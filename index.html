@@ -3,21 +3,222 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Carborax</title>
-  <style>
-    body { font-family: system-ui, sans-serif; margin: 0; color: #222; }
-    header { background: #111; color: #fff; padding: 60px 20px; text-align: center; }
-    section { max-width: 800px; margin: 40px auto; padding: 0 20px; }
-  </style>
+  <title>CarboraX | Carbon Credit Brokerage & Compliance for India's Carbon Market</title>
+  <meta name="description" content="CarboraX is a climate tech startup from Palakkad, Kerala, building a brokerage platform for Carbon Credit Certificates under India's Carbon Credit Trading Scheme, with compliance tools, carbon projects and advisory.">
+  <meta property="og:title" content="CarboraX | Carbon Credit Brokerage & Compliance">
+  <meta property="og:description" content="Trade Carbon Credit Certificates, meet your targets and report emissions with CarboraX.">
+  <meta property="og:url" content="https://www.carborax.com/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Carborax</h1>
-    <p>Your tagline goes here</p>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="top">
+    <div class="nav-inner">
+      <a href="#top" class="logo" aria-label="CarboraX home">Carbora<span>X</span></a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links">
+        <a href="#what-we-do">What we do</a>
+        <a href="#ccts">CCTS</a>
+        <a href="#biochar">Biochar</a>
+        <a href="#support">Supported by</a>
+        <a href="#contact" class="nav-cta">Contact us</a>
+      </nav>
+    </div>
   </header>
-  <section>
-    <h2>About us</h2>
-    <p>Describe what Carborax does.</p>
-  </section>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-card">
+        <h1>Carbon markets,<br><span class="lime">made tradeable.</span></h1>
+        <p class="hero-sub">
+          CarboraX is developing a brokerage platform for Carbon Credit Certificates under
+          India's Carbon Credit Trading Scheme, paired with compliance tools that help
+          companies meet their targets and report their emissions.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-lime">Talk to us</a>
+          <a href="#what-we-do" class="btn btn-ghost">What we do →</a>
+        </div>
+      </div>
+      <div class="hero-strip">
+        <span>Brokerage</span><span>Compliance</span><span>Carbon projects</span><span>Advisory</span>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DO ============ -->
+    <section class="section" id="what-we-do">
+      <h2 class="section-title">What we do</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-num">01</div>
+          <h3>Brokerage platform</h3>
+          <p>A better way for companies to buy and sell Carbon Credit Certificates on the
+            government-approved exchanges, with clear pricing, simple order placement and
+            settlement support.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">02</div>
+          <h3>Compliance tools</h3>
+          <p>Track your emission-intensity targets, measure your position and prepare the
+            reports you need, so you know exactly how many certificates to buy or can sell.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">03</div>
+          <h3>Carbon credit projects</h3>
+          <p>We develop high-quality, verifiable carbon projects, starting with an
+            industrial-scale biochar plant planned in Palakkad, Kerala.</p>
+        </article>
+        <article class="card">
+          <div class="card-num">04</div>
+          <h3>Carbon market advisory</h3>
+          <p>Practical guidance for businesses entering carbon markets: obligations,
+            strategy, offset opportunities and how to make the most of the new scheme.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ CCTS ============ -->
+    <section class="section split" id="ccts">
+      <div>
+        <h2 class="section-title">India's carbon market is here</h2>
+        <p class="lead">
+          Under the Carbon Credit Trading Scheme (CCTS), obligated industries receive
+          greenhouse-gas emission-intensity targets. Companies that beat their targets earn
+          Carbon Credit Certificates; those that fall short must buy them. Certificates are
+          traded on India's power exchanges.
+        </p>
+        <p class="lead muted">
+          CarboraX sits between your business and the exchange: helping you understand your
+          position, trade efficiently, and stay compliant.
+        </p>
+      </div>
+      <ol class="steps">
+        <li><span>1</span><div><h4>Measure</h4><p>Understand your emissions and your target under the scheme.</p></div></li>
+        <li><span>2</span><div><h4>Plan</h4><p>See your surplus or shortfall and the best way to close the gap.</p></div></li>
+        <li><span>3</span><div><h4>Trade</h4><p>Buy or sell Carbon Credit Certificates on the exchanges through CarboraX.</p></div></li>
+        <li><span>4</span><div><h4>Report</h4><p>Prepare compliance and emissions reports with confidence.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ============ BIOCHAR ============ -->
+    <section class="section" id="biochar">
+      <div class="feature">
+        <div class="feature-text">
+          <p class="eyebrow">Upcoming project</p>
+          <h2>Industrial-scale biochar, <span class="lime">made in South India.</span></h2>
+          <p>
+            Biochar locks carbon from agricultural and biomass residues into a stable form
+            that can stay in the soil for centuries, while improving soil health for farmers.
+            Our planned plant in Palakkad will turn local residues into biochar and generate
+            high-quality carbon removal credits.
+          </p>
+          <ul class="ticks">
+            <li>Durable carbon removal</li>
+            <li>Better use of agricultural residue</li>
+            <li>Healthier soils for local farmers</li>
+          </ul>
+        </div>
+        <div class="feature-visual" aria-hidden="true">
+          <div class="ring"></div>
+          <div class="ring r2"></div>
+          <div class="ring r3"></div>
+          <div class="core">CO₂ → C</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SUPPORTED BY ============ -->
+    <section class="section" id="support">
+      <h2 class="section-title">Supported by</h2>
+      <div class="partners">
+        <figure class="partner">
+          <div class="partner-logo"><img src="assets/ksum.png" alt="Kerala Startup Mission logo" loading="lazy"></div>
+          <figcaption><strong>Kerala Startup Mission</strong><span>Supported startup</span></figcaption>
+        </figure>
+        <figure class="partner">
+          <div class="partner-logo"><img src="assets/phdcci-carbon-market-forum.jpg" alt="PHDCCI Carbon Market Forum logo" loading="lazy"></div>
+          <figcaption><strong>PHDCCI Carbon Market Forum</strong><span>Founding member</span></figcaption>
+        </figure>
+        <figure class="partner">
+          <div class="partner-logo"><img src="assets/phdcci-centre-for-sustainability.png" alt="PHDCCI Centre for Sustainability logo" loading="lazy"></div>
+          <figcaption><strong>PHDCCI Centre for Sustainability</strong><span>Supported by</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="contact-card">
+        <div>
+          <h2>Ready for India's<br><span class="lime">carbon market?</span></h2>
+          <p class="lead">Whether you are an obligated entity, a project developer or just
+            getting started, we would love to talk.</p>
+        </div>
+        <div class="contact-list">
+          <a href="mailto:support@carborax.com" class="contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            <span><small>Email</small>support@carborax.com</span>
+          </a>
+          <a href="tel:+918590806409" class="contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z" fill="currentColor"/></svg>
+            <span><small>Phone</small>+91 85908 06409</span>
+          </a>
+          <a href="https://www.linkedin.com/company/carborax" target="_blank" rel="noopener" class="contact-item">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            <span><small>LinkedIn</small>Follow CarboraX</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <a href="#top" class="logo small">Carbora<span>X</span></a>
+      <p>CarboraX Private Limited · Palakkad, Kerala, India</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/company/carborax" target="_blank" rel="noopener" aria-label="CarboraX on LinkedIn">
+          <svg viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+        </a>
+        <a href="mailto:support@carborax.com" aria-label="Email CarboraX">
+          <svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        </a>
+      </div>
+    </div>
+    <p class="copyright">© <span id="year">2026</span> CarboraX Private Limited. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const btn = document.querySelector('.menu-btn');
+    const links = document.querySelector('.nav-links');
+    btn.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open);
+    });
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+      links.classList.remove('open');
+      btn.setAttribute('aria-expanded', false);
+    }));
+    // Footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Fade-in on scroll
+    const io = new IntersectionObserver(entries => entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    }), { threshold: 0.12 });
+    document.querySelectorAll('.section, .hero-card').forEach(el => { el.classList.add('fade'); io.observe(el); });
+  </script>
 </body>
 </html>
